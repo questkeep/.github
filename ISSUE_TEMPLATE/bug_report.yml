@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting! The [Troubleshooting](https://github.com/questkeep/questkeep/wiki/Troubleshooting) page may already have the answer. A plugin that isn't from the questkeep organization gets its bugs reported to its author.
+        Thanks for reporting! The [Troubleshooting](https://questkeep.github.io/user/Troubleshooting) page may already have the answer. A plugin that isn't from the questkeep organization gets its bugs reported to its author.
   - type: textarea
     id: what-happened
     attributes:

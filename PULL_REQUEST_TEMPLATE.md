@@ -4,4 +4,4 @@
 
 - [ ] A changeset for anything users will notice (`pnpm changeset add …`, see `.changeset/README.md`), or the `no changeset` label if nothing is user-visible
 - [ ] Tests for the change; the repository's checks pass locally
-- [ ] Docs (README, wiki) updated where they describe what changed
+- [ ] Docs (README, manual) updated where they describe what changed
