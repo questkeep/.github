@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest something Questkeep or one of its plugins should do.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas that are already planned are in the [roadmap](https://github.com/questkeep/questkeep/blob/main/docs/ROADMAP.md). For an open-ended idea, a [discussion](https://github.com/questkeep/questkeep/discussions) is a good first step.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The problem or the situation, not only the solution. "When I …, I want to … because …"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could it work?
+      description: What you imagine in the app (where it is, what it shows, what it does).
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today instead?
+      description: A workaround, another app, or nothing.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Checked
+      options:
+        - label: I searched the existing issues and the roadmap and found none for this.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea to discuss
+    url: https://github.com/questkeep/questkeep/discussions
+    about: Ask how something works, or talk an idea through before it becomes a feature request.
+  - name: Troubleshooting
+    url: https://github.com/questkeep/questkeep/wiki/Troubleshooting
+    about: Common problems, the log file and safe mode.
+  - name: Security problem
+    url: https://github.com/questkeep/questkeep/security/advisories/new
+    about: Report vulnerabilities privately, never in a public issue (see SECURITY.md).

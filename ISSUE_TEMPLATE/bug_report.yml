@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in Questkeep or one of its plugins doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The [Troubleshooting](https://github.com/questkeep/questkeep/wiki/Troubleshooting) page may already have the answer. A plugin that isn't from the questkeep organization gets its bugs reported to its author.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Questkeep's version (Settings → About). For a plugin, its version too.
+      placeholder: Questkeep 0.9.0, plugin 1.2.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11, Ubuntu 24.04, …
+    validations:
+      required: true
+  - type: input
+    id: store
+    attributes:
+      label: Store involved
+      description: If it is about a store's games or account (Steam, Epic, GOG, …).
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        The relevant part of the log (Settings → About → Logs directory → Open folder). Remove account names and other personal data first.
+      render: text
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Checked
+      options:
+        - label: I searched the existing issues and found none for this.
+          required: true
